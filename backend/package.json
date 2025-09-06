@@ -1,0 +1,20 @@
+{
+  "name": "drone-disaster-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "mongodb": "^6.19.0",
+    "mongoose": "^8.18.0",
+    "react-leaflet-draw": "^0.20.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
